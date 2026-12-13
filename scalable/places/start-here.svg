@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Banana Menu</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".2"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#B57614" d="M7 25Q23 43 36 27q5-6 8-18l9-3 4 5-4 10q-1 20-20 29Q13 59 6 36L4 30Z"/>
+    <path fill="#D79921" d="M7 25q12 15 24 7 10-7 13-23l9-3 1 6q-3 21-18 32Q20 55 8 39l-4-9Z"/>
+    <path fill="#F2C560" d="M7 25q12 15 24 7 10-7 13-23l7-2q-3 19-17 30Q20 47 7 29Z"/>
+    <path fill="#79740E" d="m44 9 9-3 4 5-7 3Z"/>
+    <path fill="#665C54" d="m7 25 4 5-4 6-3-6Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" stroke-width="2" d="M12 32q10 9 21 1"/>
+  </g>
+</svg>

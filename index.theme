@@ -1,0 +1,12 @@
+[Icon Theme]
+Name=Banana Brothers
+Comment=Yet another banana icons theme for legends!
+Inherits=Adwaita,hicolor
+Example=folder
+Directories=scalable/places
+
+[scalable/places]
+Context=Places
+Type=Scalable
+MinSize=16
+MaxSize=256
