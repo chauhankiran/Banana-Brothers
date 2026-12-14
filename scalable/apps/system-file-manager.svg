@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>File Manager</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".2"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m8 22 13-12h32q3 0 3 4v29L43 54H8Z"/>
+    <path fill="#A4C2B0" d="m8 22 13-12h33L42 22Z"/>
+    <path fill="#458588" d="M8 22h35v32H8Z"/>
+    <path fill="#3C3836" d="M12 27h27v17H12Z"/>
+    <path fill="#EBDBB2" d="m17 31 5-7h14l2 13H17Z"/>
+    <path fill="#F2C560" d="m14 35 5-5h8l3 3h10l-5 10H14Z"/>
+    <path fill="#D79921" d="M9 37h30l-3 13H7Z"/>
+    <rect x="17" y="41" width="12" height="4" rx="1" fill="#FBF1C7"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="m47 29 5-4m-5 9 5-4"/>
+  </g>
+</svg>
