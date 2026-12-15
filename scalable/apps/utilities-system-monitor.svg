@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>System Monitor</title>
+  <ellipse cx="32" cy="55" rx="26" ry="3" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.4" stroke-linejoin="round">
+    <path fill="#928374" d="m8 16 9-7h40v36l-9 9H8Z"/>
+    <path fill="#EBDBB2" d="m8 16 9-7h40l-9 7Z"/>
+    <rect x="7" y="15" width="42" height="39" rx="4" fill="#D5C4A1"/>
+    <rect x="11" y="19" width="34" height="25" rx="3" fill="#3C3836"/>
+    <path d="M16 32h5l4-7 6 13 4-8h5" fill="none" stroke="#A9C568" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="40" cy="49" r="2" fill="#D65D0E" stroke="none"/>
+  </g>
+</svg>
