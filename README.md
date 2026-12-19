@@ -1,6 +1,6 @@
 # Banana Brothers
 
-Banana Brothers is a colorful 2.5D icon theme for GNU/Linux. The **v0.1.0 preview** focuses on LXQt and PCManFM-Qt. It includes folders, file-manager controls, application launchers and menu categories, session actions, and tray indicators for volume, battery, Wi-Fi, Bluetooth, and notifications.
+Banana Brothers is a colorful 2.5D icon theme for GNU/Linux. The [v0.1.0 release](https://github.com/chauhankiran/Banana-Brothers/releases/tag/v0.1.0) focuses on LXQt and PCManFM-Qt. It includes folders, file-manager controls, application launchers and menu categories, session actions, and tray indicators for volume, battery, Wi-Fi, Bluetooth, and notifications.
 
 ![PCManFM-Qt with Banana Brothers icons in the toolbar, location bar, and Places sidebar](docs/pcmanfm-preview.png)
 
