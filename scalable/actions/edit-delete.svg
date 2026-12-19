@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Delete</title>
+  <ellipse cx="32" cy="55" rx="26" ry="3" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.4" stroke-linejoin="round">
+    <path fill="#928374" d="m13 23 5 27q1 6 14 7 13-1 14-7l5-27Z"/>
+    <path fill="#BDAE93" d="m13 23 5 27q1 5 11 6l-2-30Z"/>
+    <path fill="#EBDBB2" d="M24 16v-6h16v6h-5v-2h-6v2Z"/>
+    <ellipse cx="32" cy="22" rx="22" ry="7" fill="#D5C4A1"/>
+    <path fill="none" stroke="#EBDBB2" stroke-linecap="round" d="M14 21q6-4 14-4"/>
+    <path fill="#CC241D" d="m25 34 4-3 5 6 6-5 3 4-6 5 5 6-4 3-5-6-6 5-3-4 6-5Z"/>
+  </g>
+</svg>

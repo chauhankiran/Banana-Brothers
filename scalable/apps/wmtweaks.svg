@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Window Manager Tweaks</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m7 19 12-10h36v33L44 54H7Z"/>
+    <path fill="#A4C2B0" d="m7 19 12-10h36L44 19Z"/>
+    <path fill="#458588" d="M7 19h37v35H7Z"/>
+    <path fill="#FBF1C7" d="M11 25h28v21H11Z"/>
+    <path stroke="#665C54" stroke-width="2.3" stroke-linecap="round" d="M15 31h19m-19 8h19"/>
+    <rect x="18" y="28" width="6" height="6" rx="1" fill="#D79921"/>
+    <rect x="29" y="36" width="6" height="6" rx="1" fill="#B16286"/>
+    <path stroke="#A4C2B0" d="m48 30 4-4m-4 11 4-4"/>
+  </g>
+</svg>

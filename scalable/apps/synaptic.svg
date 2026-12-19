@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Synaptic Package Manager</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#B57614" d="M6 23 20 10h35v31L41 55H6Z"/>
+    <path fill="#F2C560" d="M6 23 20 10h35L41 23Z"/>
+    <path fill="#D79921" d="M6 23h35v32H6Z"/>
+    <path fill="#EBDBB2" d="m17 23 14-13h9L26 23v11l-5-2-4 2Z"/>
+    <path fill="#076678" d="M33 34h23v16l-5 5H33Z"/>
+    <path fill="#458588" d="M32 33h20v22H32Z"/>
+    <path d="M37 39h10m-10 5h10m-10 5h10" fill="none" stroke="#FBF1C7" stroke-linecap="round"/>
+    <path d="M39 37v4m6 1v4m-3 1v4" stroke="#F2C560" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

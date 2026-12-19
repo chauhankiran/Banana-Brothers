@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Sound &amp; Video</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m8 21 13-10h31q5 0 5 5v26L44 53H8Z"/>
+    <path fill="#A4C2B0" d="m8 21 13-10h31L42 21Z"/>
+    <rect x="7" y="20" width="37" height="33" rx="3" fill="#458588"/>
+    <rect x="12" y="24" width="27" height="19" rx="2" fill="#3C3836"/>
+    <path fill="#F2C560" d="m22 27 11 6-11 7Z"/>
+    <circle cx="32" cy="48" r="2" fill="#D65D0E"/>
+    <circle cx="38" cy="48" r="2" fill="#B6C985"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="m48 29 5-4m-5 10 5-4"/>
+  </g>
+</svg>

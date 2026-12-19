@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Sublime Text</title>
+  <ellipse cx="32" cy="55" rx="23" ry="4" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#282828" d="m11 46 10-9 33-2v8L41 55H11Z"/>
+    <path fill="#665C54" d="m11 46 10-9h33L41 47Z"/>
+    <path fill="#AF3A03" d="m8 16 38-10 8 5-5 10-21 7 22 4 3 10-38 11-7-6 4-9 20-7-20-4Z"/>
+    <path fill="#D65D0E" d="m8 16 38-10 8 5-37 11Z"/>
+    <path fill="#F2A16E" d="m17 22 37-11-5 10-37 10Z"/>
+    <path fill="#B57614" d="m12 31 16-5 22 6-13 5Z"/>
+    <path fill="#D65D0E" d="m12 38 38-6 3 10-38 11-7-6Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-width="1.7" stroke-linecap="round" d="m19 24 18-5m-21 23 10-2m4-1 6-1"/>
+  </g>
+</svg>

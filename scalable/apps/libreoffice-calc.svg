@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>LibreOffice Calc</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#427B58" d="m10 16 12-9h26l8 8v32l-12 10H10Z"/>
+    <path fill="#A9C568" d="m10 16 12-9h26l-9 9Z"/>
+    <path fill="#689D6A" d="M10 16h28l8 8v33H10Z"/>
+    <path fill="#D5C4A1" d="M38 16v8h8Z"/>
+    <path fill="#FBF1C7" d="M15 27h26v24H15Z"/>
+    <path fill="none" stroke="#427B58" stroke-width="1.6" d="M19 32h18v15H19Zm0 5h18m-18 5h18m-12-10v15m6-15v15"/>
+  </g>
+</svg>

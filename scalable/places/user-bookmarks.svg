@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Favorites</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="m14 13 9-6h28v38l-9 7-14-7-14 8Z"/>
+    <path fill="#E4ABC0" d="m14 13 9-6h28l-9 6Z"/>
+    <path fill="#B16286" d="M14 13h28v39l-14-8-14 9Z"/>
+    <path fill="#F2C560" d="m28 18 3.2 6.5 7.2 1-5.2 5.2 1.2 7.3-6.4-3.5-6.4 3.5 1.2-7.3-5.2-5.2 7.2-1Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" d="M17 17h6"/>
+  </g>
+</svg>

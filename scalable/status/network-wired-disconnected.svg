@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Wired Disconnected</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".2"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="none" stroke="#504945" stroke-width="8" stroke-linecap="round" d="M12 48q-5-9 8-14l10-4"/>
+    <path fill="none" stroke="#D79921" stroke-width="4.5" stroke-linecap="round" d="M12 48q-5-9 8-14l10-4"/>
+    <path fill="#B57614" d="m31 18 12-11h13v12L44 31Z"/>
+    <path fill="#F2C560" d="m31 18 12-11h13L44 18Z"/>
+    <path fill="none" stroke="#B57614" stroke-width="2" d="m42 10-6 6m11-6-6 6m11-6-6 6"/>
+    <path fill="#8F3F71" d="m20 29 13-13 17 8v8L36 46l-16-9Z"/>
+    <path fill="#B16286" d="m20 29 13-13 17 8-14 14Z"/>
+    <path fill="#E4ABC0" d="m23 29 10-10 6 3-10 10Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" d="m40 35 7-7"/>
+    <circle cx="47" cy="44" r="11" fill="#CC241D"/>
+    <path d="m43 40 8 8m0-8-8 8" fill="none" stroke="#FBF1C7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

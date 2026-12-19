@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Detailed List</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m8 18 10-8h37v34l-10 9H8Z"/>
+    <path fill="#A4C2B0" d="m8 18 10-8h37l-10 8Z"/>
+    <path fill="#458588" d="M8 18h37v35H8Z"/>
+    <path fill="#FBF1C7" d="M12 22h29v26H12Z"/>
+    <path d="M16 30h22m-22 6h22m-22 6h22m-15-14v16m7-16v16" fill="none" stroke="#076678" stroke-width="1.7"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Sort Ascending</title>
+  <g stroke="#504945" stroke-width="1.4" stroke-linejoin="round">
+    <path fill="#076678" d="m8 46 4 5h28l4-5V15l-6-6H13L8 14Z"/>
+    <path fill="#458588" d="M8 14h29v33H8Z"/>
+    <path fill="#A4C2B0" d="m8 14 5-5h25l-1 5Z"/>
+    <path fill="#FBF1C7" stroke="none" d="M13 21h8v4h-8zm0 8h13v4H13zm0 8h18v4H13z"/>
+    <path fill="#B57614" d="m42 37-5-5 10-12 11 11-4 6h-3v14h-9Z"/>
+    <path fill="#D79921" d="m37 32 10-12 10 12h-6v16h-8V32Z"/>
+  </g>
+</svg>

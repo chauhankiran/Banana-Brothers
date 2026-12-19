@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Charging 40%</title>
+  <ellipse cx="32" cy="54" rx="25" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#665C54" d="m8 25 12-11h31v27L39 53H8Z"/>
+    <path fill="#EBDBB2" d="m8 25 12-11h31L39 25Z"/>
+    <path fill="#D5C4A1" d="M8 25h31v28H8Z"/>
+    <path fill="#928374" d="m40 17 3-7h8v7l-5 4Z"/>
+    <path fill="#FBF1C7" d="m40 17 3-7h8l-5 7Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" d="M11 28h24"/>
+    <rect x="11" y="32" width="25" height="16" rx="1.5" fill="#504945"/>
+    <rect x="13.5" y="35" width="8" height="10" rx=".65" fill="#689D6A" stroke="none"/>
+    <rect x="13.5" y="35" width="8" height="1.6" rx=".5" fill="#FBF1C7" opacity=".65" stroke="none"/>
+    <circle cx="49" cy="39" r="10" fill="#D79921"/>
+    <path fill="#FBF1C7" stroke="none" d="m48 32-5 8h5l-1 6 7-9h-5l2-5Z"/>
+  </g>
+</svg>

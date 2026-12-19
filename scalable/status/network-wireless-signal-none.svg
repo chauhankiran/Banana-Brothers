@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Wi-Fi None</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".2"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="none" stroke="#504945" stroke-width="5" stroke-linecap="round" d="M39 27 47 9"/>
+    <path fill="none" stroke="#EBDBB2" stroke-width="2.3" stroke-linecap="round" d="M39 27 47 9"/>
+    <circle cx="47" cy="9" r="3.5" fill="#D65D0E"/>
+    <path fill="#076678" d="m7 33 13-10h36v19L44 53H7Z"/>
+    <path fill="#A4C2B0" d="m7 33 13-10h36L44 33Z"/>
+    <path fill="#458588" d="M7 33h37v20H7Z"/>
+    <path fill="#3C3836" d="M10 35h32v16H10Z"/>
+    <path fill="none" stroke="#EBDBB2" stroke-linecap="round" d="m13 31 9-5h22"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="m48 39 5-4m-5 9 5-4"/>
+    <rect x="12" y="42" width="5.5" height="7" rx=".6" fill="#59524C" stroke="none"/>
+    <rect x="19.5" y="40" width="5.5" height="9" rx=".6" fill="#59524C" stroke="none"/>
+    <rect x="27" y="38" width="5.5" height="11" rx=".6" fill="#59524C" stroke="none"/>
+    <rect x="34.5" y="36" width="5.5" height="13" rx=".6" fill="#59524C" stroke="none"/>
+  </g>
+</svg>

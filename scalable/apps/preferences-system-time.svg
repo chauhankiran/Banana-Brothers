@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Date and Time</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#AF3A03" d="M8 18 18 9h38v35L45 54H8Z"/>
+    <path fill="#F2A16E" d="M8 18 18 9h38l-11 9Z"/>
+    <path fill="#D65D0E" d="M8 18h37v36H8Z"/>
+    <circle cx="27" cy="35" r="14" fill="#FBF1C7"/>
+    <path fill="none" stroke="#504945" stroke-width="2.6" stroke-linecap="round" d="M27 26v10l7 3"/>
+    <circle cx="27" cy="35" r="2.1" fill="#458588" stroke="none"/>
+  </g>
+</svg>

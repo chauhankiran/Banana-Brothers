@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Forward</title>
+  <g transform="scale(4)">
+    <path d="m8.6 2.4-1.5 1.4L10.3 7H1.8v2h8.5l-3.2 3.2 1.5 1.4L14 8Z" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <path d="m8.6 2.4-1.5 1.4L10.3 7H1.8v2h8.5l-3.2 3.2 1.5 1.4L14 8Z" fill="#458588" />
+    <path d="m8.6 2.4-1.5 1.4L10.3 7H1.8v2h8.5l-3.2 3.2 1.5 1.4L14 8Z" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

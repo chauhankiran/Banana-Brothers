@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>All Applications</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="M7 18 19 8h37v35L44 55H7Z"/>
+    <path fill="#A4C2B0" d="M7 18 19 8h37L44 18Z"/>
+    <path fill="#458588" d="M7 18h37v37H7Z"/>
+    <rect x="12" y="23" width="11" height="11" rx="2" fill="#F2C560"/>
+    <rect x="28" y="23" width="11" height="11" rx="2" fill="#E4ABC0"/>
+    <rect x="12" y="39" width="11" height="11" rx="2" fill="#A9C568"/>
+    <rect x="28" y="39" width="11" height="11" rx="2" fill="#FBF1C7"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="m48 28 5-5m-5 15 5-5"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Eject</title>
+  <g transform="scale(4)">
+    <path d="m8 2 6 8H2ZM2 12h12v2H2Z" fill="#7C6F64" transform="translate(.36 .53)" opacity=".9" />
+    <path d="m8 2 6 8H2ZM2 12h12v2H2Z" fill="#BDAE93" />
+    <path d="m8 2 6 8H2ZM2 12h12v2H2Z" fill="none" stroke="#EBDBB2" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Paste</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="m12 16 7-6h32v41l-7 7H12Z"/>
+    <path fill="#B16286" d="M12 16h32v42H12Z"/>
+    <path fill="#E4ABC0" d="m12 16 7-6h32l-7 6Z"/>
+    <path fill="#FBF1C7" d="M17 23h23v28H17Z"/>
+    <path fill="#D79921" d="M20 18v-5h5V9a4 4 0 0 1 8 0v4h5v5Z"/>
+    <path fill="none" stroke="#928374" stroke-width="2.3" stroke-linecap="round" d="M22 31h12m-12 7h12m-12 7h8"/>
+  </g>
+</svg>

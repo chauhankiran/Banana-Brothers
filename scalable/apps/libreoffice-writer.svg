@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>LibreOffice Writer</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m10 16 12-9h26l8 8v32l-12 10H10Z"/>
+    <path fill="#A4C2B0" d="m10 16 12-9h26l-9 9Z"/>
+    <path fill="#458588" d="M10 16h28l8 8v33H10Z"/>
+    <path fill="#D5C4A1" d="M38 16v8h8Z"/>
+    <path fill="#FBF1C7" d="M15 27h26v24H15Z"/>
+    <path fill="none" stroke="#076678" stroke-width="2.4" stroke-linecap="round" d="M20 33h16m-16 6h16m-16 6h11"/>
+  </g>
+</svg>

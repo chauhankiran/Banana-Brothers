@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Google Chrome</title>
+  <ellipse cx="32" cy="55" rx="24" ry="4" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#AF3A03" d="M8 29C8 15 20 5 34 6c13 1 23 10 24 23l-1 9c-2 12-13 20-27 20S7 47 7 36Z"/>
+    <circle cx="31" cy="30" r="24" fill="#CC5136"/>
+    <path fill="#689D6A" d="M11 17 26 25q-3 6 4 12l-8 15C7 46 2 30 11 17Z"/>
+    <path fill="#F2C560" d="m39 31 15-7c4 15-6 29-22 30l-10-2 8-15q7 2 9-6Z"/>
+    <circle cx="32" cy="30" r="11" fill="#FBF1C7"/>
+    <circle cx="32" cy="30" r="8" fill="#458588"/>
+    <path d="M14 15q10-9 20-6m-8 19q2-4 6-4" fill="none" stroke="#FBF1C7" opacity=".8" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Computer</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#665C54" d="m38 15 9-8h11v39l-9 9H38Z"/>
+    <path fill="#EBDBB2" d="m38 15 9-8h11l-9 8Z"/>
+    <path fill="#D5C4A1" d="M38 15h11v40H38Z"/>
+    <path fill="none" stroke="#504945" stroke-linecap="round" d="M41 22h5m-5 5h5"/>
+    <circle cx="44" cy="49" r="1.7" fill="#689D6A" stroke="none"/>
+    <path fill="#928374" d="m8 48 9-6h19v7l-9 6H8Z"/>
+    <path fill="#D5C4A1" d="m8 48 9-6h19l-9 6Z"/>
+    <path fill="#076678" d="m7 20 8-7h26v25l-8 8H7Z"/>
+    <path fill="#A4C2B0" d="m7 20 8-7h26l-8 7Z"/>
+    <path fill="#458588" d="M7 20h26v26H7Z"/>
+    <path fill="#282828" d="M10 24h20v17H10Z"/>
+    <path fill="#689D6A" stroke="none" d="m11 37 6-7 5 4 3-3 4 5v4H11Z"/>
+    <circle cx="24" cy="28" r="1.6" fill="#F2C560" stroke="none"/>
+  </g>
+</svg>

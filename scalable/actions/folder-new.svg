@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>New Folder</title>
+  <g transform="scale(4)">
+    <path d="M1 4a1 1 0 0 1 1-1h4l1.5 1.5H13a1 1 0 0 1 1 1v1H7V9H4v3.5H2a1 1 0 0 1-1-1Z" fill="#B57614" transform="translate(.36 .53)" opacity=".9" />
+    <path d="M1 4a1 1 0 0 1 1-1h4l1.5 1.5H13a1 1 0 0 1 1 1v1H7V9H4v3.5H2a1 1 0 0 1-1-1Z" fill="#D79921" />
+    <path d="M1 4a1 1 0 0 1 1-1h4l1.5 1.5H13a1 1 0 0 1 1 1v1H7V9H4v3.5H2a1 1 0 0 1-1-1Z" fill="none" stroke="#F8D680" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <path d="M10 7.5h2V10h2.5v2H12v2.5h-2V12H7.5v-2H10Z" fill="#B57614" transform="translate(.36 .53)" opacity=".9" />
+    <path d="M10 7.5h2V10h2.5v2H12v2.5h-2V12H7.5v-2H10Z" fill="#D79921" />
+    <path d="M10 7.5h2V10h2.5v2H12v2.5h-2V12H7.5v-2H10Z" fill="none" stroke="#F8D680" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

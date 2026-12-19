@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>mpv Media Player</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m7 25 14-10h37v21L44 51H7Z"/>
+    <path fill="#A4C2B0" d="m7 25 14-10h37L44 25Z"/>
+    <path fill="#458588" d="M7 25h37v26H7Z"/>
+    <path fill="#675168" d="m12 21 4-10 33-5 8 4-32 11Z"/>
+    <path d="m18 14 5-1m5-1 5-1m5-1 5-1" fill="none" stroke="#E4ABC0" stroke-width="2.1" stroke-linecap="round"/>
+    <path fill="#3C3836" d="M11 29h29v18H11Z"/>
+    <path fill="#A9C568" d="m21 31 11 7-11 7Z"/>
+    <circle cx="48" cy="30" r="1.8" fill="#F2C560" stroke="none"/>
+  </g>
+</svg>

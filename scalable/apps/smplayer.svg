@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>SMPlayer</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="M8 21 22 10h32v34L42 55H8Z"/>
+    <path fill="#E4ABC0" d="M8 21 22 10h32L42 21Z"/>
+    <path fill="#B16286" d="M8 21h34v34H8Z"/>
+    <path fill="#3C3836" d="M12 25h26v21H12Z"/>
+    <path fill="#F2C560" d="m21 29 12 7-12 7Z"/>
+    <path fill="#F2C560" d="m47 23 4-3v20l-4 4Z"/>
+    <circle cx="17" cy="51" r="2" fill="#A9C568"/>
+    <circle cx="34" cy="51" r="2" fill="#EBDBB2"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Parent Folder</title>
+  <g transform="scale(4)">
+    <path d="M2.4 7.4 8 2l5.6 5.4-1.4 1.5L9 5.7v8.5H7V5.7L3.8 8.9Z" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <path d="M2.4 7.4 8 2l5.6 5.4-1.4 1.5L9 5.7v8.5H7V5.7L3.8 8.9Z" fill="#458588" />
+    <path d="M2.4 7.4 8 2l5.6 5.4-1.4 1.5L9 5.7v8.5H7V5.7L3.8 8.9Z" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

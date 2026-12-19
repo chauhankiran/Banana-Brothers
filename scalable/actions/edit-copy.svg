@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Copy</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m9 13 7-6h24l7 9v27l-7 6H9Z"/>
+    <path fill="#458588" d="M9 13h28l3 6v28H9Z"/>
+    <path fill="#A4C2B0" d="m9 13 7-6h24l-3 6Z"/>
+    <path fill="#A89984" d="m22 23 5-4h19l10 10v23l-5 5H22Z"/>
+    <path fill="#FBF1C7" d="M22 23h20l9 9v25H22Z"/>
+    <path fill="#D5C4A1" d="M42 23v9h9Z"/>
+    <path d="M28 38h16m-16 6h16m-16 6h10" fill="none" stroke="#928374" stroke-linecap="round" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Character Map</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m7 18 11-9h38v35L45 54H7Z"/>
+    <path fill="#A4C2B0" d="m7 18 11-9h38l-11 9Z"/>
+    <path fill="#458588" d="M7 18h38v36H7Z"/>
+    <rect x="11" y="22" width="30" height="28" rx="2" fill="#FBF1C7"/>
+    <path d="M26 23v26M12 36h28" fill="none" stroke="#BDAE93"/>
+    <path d="m15 32 3-6 4 6m-6-2h5m8 16 4-7 4 7m-8 0h8" stroke="#504945" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <circle cx="33.5" cy="29.5" r="3.3" fill="#B16286"/>
+    <path d="M15 44h7m-3.5-3.5v7" fill="none" stroke="#458588" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Firefox</title>
+  <ellipse cx="32" cy="56" rx="25" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.45" stroke-linejoin="round">
+    <path fill="#9D3020" d="M19 34 9 27 8 9l13 8 11-10 4 17q9 6 6 16l-3 6 12-9 5-13q6 16-5 26-12 11-29 3-9-4-9-12Z"/>
+    <path fill="#D65D0E" d="M9 12l13 8 10-13 4 17q6 4 4 10l-5 8-15-2-12-14Z"/>
+    <path fill="#F2A16E" d="m13 17 8 6-6 4Zm12 4 6-9 2 11Z"/>
+    <path fill="#FBF1C7" d="m14 28 10 3 13-4q4 6-3 13l-8 5-8-5Z"/>
+    <path fill="#504945" d="m23 34 5 1-2 4Z"/>
+    <circle cx="32" cy="30" r="1.4" fill="#504945" stroke="none"/>
+    <path fill="#F2A04B" d="M14 40q8 11 22 5 14-5 19-22 6 13-1 23-9 13-26 10-12-2-15-10Z"/>
+    <path fill="#FBF1C7" d="M46 38q6-6 9-15 3 6 2 12l-6 8Z"/>
+  </g>
+</svg>

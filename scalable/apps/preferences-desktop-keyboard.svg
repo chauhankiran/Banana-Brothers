@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Shortcut Keys</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#928374" d="M5 31 22 15h32l5 8-17 25H6Z"/>
+    <path fill="#EBDBB2" d="M5 31 22 15h32L39 38H5Z"/>
+    <path fill="#BDAE93" d="M5 31h36v10H5Z"/>
+    <path d="m16 29 8-8h4l-8 8zm9 0 8-8h4l-8 8zm9 0 8-8h4l-8 8Z" fill="#458588"/>
+    <path fill="#D79921" d="M17 33h13l-2 4H15Z"/>
+  </g>
+</svg>

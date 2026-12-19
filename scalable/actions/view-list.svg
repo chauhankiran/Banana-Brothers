@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>List View</title>
+  <g transform="scale(4)">
+    <rect x="2" y="3" width="2" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="2" y="3" width="2" height="2" rx="0.6" fill="#458588" />
+    <rect x="2" y="3" width="2" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="5.5" y="3" width="8.5" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="5.5" y="3" width="8.5" height="2" rx="0.6" fill="#458588" />
+    <rect x="5.5" y="3" width="8.5" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="2" y="7" width="2" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="2" y="7" width="2" height="2" rx="0.6" fill="#458588" />
+    <rect x="2" y="7" width="2" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="5.5" y="7" width="8.5" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="5.5" y="7" width="8.5" height="2" rx="0.6" fill="#458588" />
+    <rect x="5.5" y="7" width="8.5" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="2" y="11" width="2" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="2" y="11" width="2" height="2" rx="0.6" fill="#458588" />
+    <rect x="2" y="11" width="2" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="5.5" y="11" width="8.5" height="2" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="5.5" y="11" width="8.5" height="2" rx="0.6" fill="#458588" />
+    <rect x="5.5" y="11" width="8.5" height="2" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Compact List</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m8 18 10-8h37v34l-10 9H8Z"/>
+    <path fill="#A4C2B0" d="m8 18 10-8h37l-10 8Z"/>
+    <path fill="#458588" d="M8 18h37v35H8Z"/>
+    <path fill="#FBF1C7" d="M12 22h29v26H12Z"/>
+    <path d="M17 29h18m-18 6h14m-14 6h17" fill="none" stroke="#076678" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

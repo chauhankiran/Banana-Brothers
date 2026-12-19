@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>XTerm and UXTerm</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#665C54" d="m7 19 12-9h34l4 5v28L43 55H7Z"/>
+    <path fill="#BDAE93" d="m7 19 12-9h34L43 19Z"/>
+    <path fill="#928374" d="M7 19h36v36H7Z"/>
+    <path fill="#282828" d="M11 24h28v23H11Z"/>
+    <path fill="none" stroke="#A9C568" stroke-width="2.5" stroke-linecap="round" d="m15 29 5 5-5 5m9 1h9"/>
+    <path fill="none" stroke="#D5C4A1" stroke-linecap="round" d="m47 28 6-4m-6 10 6-4"/>
+    <circle cx="36" cy="51" r="1.6" fill="#D79921" stroke="none"/>
+  </g>
+</svg>

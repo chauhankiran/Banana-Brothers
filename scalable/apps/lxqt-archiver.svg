@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>File Archiver</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#B57614" d="m8 22 12-10h37v33L44 55H8Z"/>
+    <path fill="#F2C560" d="m8 22 12-10h37L44 22Z"/>
+    <path fill="#D79921" d="M8 22h36v33H8Z"/>
+    <path fill="#928374" d="m22 22 11-10h5L28 22v25h-6Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-width="1.8" d="M23 25h4m-4 5h4m-4 5h4"/>
+    <rect x="20" y="41" width="10" height="8" rx="1" fill="#EBDBB2"/>
+  </g>
+</svg>

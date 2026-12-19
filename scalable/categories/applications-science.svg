@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Science &amp; Education</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#928374" d="m8 48 12-9h32l5 6v5l-11 5H8Z"/>
+    <path fill="#EBDBB2" d="m8 48 12-9h32l5 6-11 4Z"/>
+    <path fill="#076678" d="M35 45q12-4 12-16 0-11-11-16l-5 8q9 4 8 10-1 7-10 8Z"/>
+    <path fill="#458588" d="m25 10 9-5 9 17-9 6Z"/>
+    <path fill="#A4C2B0" d="m25 10 4-2 9 17-4 3Z"/>
+    <path fill="#504945" d="m28 8 7-4 3 6-7 4Z"/>
+    <path fill="#D79921" d="M16 36h19l-5 5H11Z"/>
+    <circle cx="44" cy="28" r="4" fill="#D65D0E"/>
+  </g>
+</svg>

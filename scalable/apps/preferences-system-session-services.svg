@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Session Settings</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="M8 20 21 10h35v33L44 54H8Z"/>
+    <path fill="#A4C2B0" d="M8 20 21 10h35L44 20Z"/>
+    <path fill="#458588" d="M8 20h36v34H8Z"/>
+    <path fill="#FBF1C7" d="M13 25h26v22H13Z"/>
+    <path fill="none" stroke="#427B58" stroke-width="2.1" stroke-linecap="round" d="m17 32 2 2 4-5m-6 12 2 2 4-5"/>
+    <path stroke="#928374" stroke-linecap="round" d="M27 32h8m-8 9h8"/>
+    <circle cx="47" cy="41" r="9" fill="#D79921"/>
+    <path fill="#FBF1C7" d="m44 37 7 4-7 4Z"/>
+  </g>
+</svg>

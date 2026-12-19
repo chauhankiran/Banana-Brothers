@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Back</title>
+  <g transform="scale(4)">
+    <path d="M7.4 2.4 2 8l5.4 5.6 1.5-1.4L5.7 9h8.5V7H5.7l3.2-3.2Z" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <path d="M7.4 2.4 2 8l5.4 5.6 1.5-1.4L5.7 9h8.5V7H5.7l3.2-3.2Z" fill="#458588" />
+    <path d="M7.4 2.4 2 8l5.4 5.6 1.5-1.4L5.7 9h8.5V7H5.7l3.2-3.2Z" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

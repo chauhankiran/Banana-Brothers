@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Office</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#79740E" d="m6 31 11-10h40v24L45 54H6Z"/>
+    <path fill="#A9B34D" d="m6 31 11-10h40L45 31Z"/>
+    <path fill="#98971A" d="M6 31h39v23H6Z"/>
+    <path fill="#BDAE93" d="M15 14h27l7 7v20H15Z"/>
+    <path fill="#FBF1C7" d="M11 9h26l8 8v20H11Z"/>
+    <path fill="#D5C4A1" d="M37 9v8h8Z"/>
+    <path d="M17 21h19m-19 6h15" stroke="#928374" stroke-width="2" stroke-linecap="round"/>
+    <path fill="#A9B34D" d="M7 36h37l-1 17H6Z"/>
+    <rect x="19" y="41" width="13" height="6" rx="1" fill="#EBDBB2"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Shut Down</title>
+  <ellipse cx="32" cy="55" rx="26" ry="3" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.4" stroke-linejoin="round">
+    <path fill="#9D0006" d="M9 28h46v7c0 13-10 21-23 21S9 48 9 35Z"/>
+    <ellipse cx="32" cy="28" rx="23" ry="20" fill="#CC241D"/>
+    <path d="M13 25c2-8 9-13 17-14" fill="none" stroke="#EFAC82" stroke-linecap="round"/>
+    <path d="M25 21a11 11 0 1 0 14 0m-7-4v11" fill="none" stroke="#FBF1C7" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

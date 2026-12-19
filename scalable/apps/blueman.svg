@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Bluetooth Manager</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="m9 20 12-11h30v35L39 55H9Z"/>
+    <path fill="#E4ABC0" d="m9 20 12-11h30L39 20Z"/>
+    <path fill="#B16286" d="M9 20h30v35H9Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m15 33 15 13-7 5V26l7 6-15 12"/>
+    <path fill="#458588" d="m34 36 9-6h14v17l-9 8H34Z"/>
+    <path fill="#A4C2B0" d="m34 36 9-6h14l-9 6Z"/>
+    <path fill="#076678" d="M34 36h14v19H34Z"/>
+    <circle cx="41" cy="42" r="2.5" fill="#A9C568"/>
+    <circle cx="41" cy="49" r="2.5" fill="#F2C560"/>
+  </g>
+</svg>

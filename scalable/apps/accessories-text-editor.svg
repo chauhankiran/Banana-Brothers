@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Text Editor</title>
+  <ellipse cx="32" cy="55" rx="25" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#427B58" d="M9 14 18 8h26l7 6v36l-7 6H9Z"/>
+    <path fill="#689D6A" d="M9 14h35v42H9Z"/>
+    <path fill="#A9C568" d="m9 14 9-6h26l-7 6Z"/>
+    <rect x="13" y="19" width="26" height="31" rx="2" fill="#FBF1C7"/>
+    <path d="M18 25h14m-14 6h14m-14 6h12m-12 6h8" fill="none" stroke="#928374" stroke-width="1.7" stroke-linecap="round"/>
+    <path fill="#D79921" d="m32 45 16-25 6 4-16 25-9 5Z"/>
+    <path fill="#F2C560" d="m32 45 6 4-9 5Z"/>
+    <path fill="#B16286" d="m46 23 4-6q2-2 5 0l1 1q2 2 0 4l-3 5Z"/>
+  </g>
+</svg>

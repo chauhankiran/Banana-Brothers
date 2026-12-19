@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Vim</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#427B58" d="M6 21 20 9h33l6 7-19 37-13 5Z"/>
+    <path fill="#A9C568" d="M6 21 20 9h33l-12 12Z"/>
+    <path fill="#689D6A" d="M6 21h35L27 58Z"/>
+    <path fill="#3C3836" d="m12 24 13 26 10-26Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="m17 28 8 15 6-15"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="m43 26 10-10"/>
+  </g>
+</svg>

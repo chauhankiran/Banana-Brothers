@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Other Applications</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m8 27 13-11h35v24L43 53H8Z"/>
+    <path fill="#458588" d="M8 27h35v26H8Z"/>
+    <path fill="#A4C2B0" d="m8 27 13-11h35L43 27Z"/>
+    <path fill="#8F3F71" d="m17 14 9-8h27l-8 8-8 5Z"/>
+    <path fill="#E4ABC0" d="m17 14 9-8h27l-9 8Z"/>
+    <path fill="#B16286" d="m17 14 27 0-3 7H13Z"/>
+    <path fill="#F2C560" d="M20 37h11v8H20Z"/>
+    <path fill="none" stroke="#A4C2B0" stroke-linecap="round" d="M12 31h27"/>
+  </g>
+</svg>

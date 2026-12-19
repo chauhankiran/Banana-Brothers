@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Grid View</title>
+  <g transform="scale(4)">
+    <rect x="2" y="2" width="4.6" height="4.6" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="2" y="2" width="4.6" height="4.6" rx="0.6" fill="#458588" />
+    <rect x="2" y="2" width="4.6" height="4.6" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="2" y="9.4" width="4.6" height="4.6" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="2" y="9.4" width="4.6" height="4.6" rx="0.6" fill="#458588" />
+    <rect x="2" y="9.4" width="4.6" height="4.6" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="9.4" y="2" width="4.6" height="4.6" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="9.4" y="2" width="4.6" height="4.6" rx="0.6" fill="#458588" />
+    <rect x="9.4" y="2" width="4.6" height="4.6" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+    <rect x="9.4" y="9.4" width="4.6" height="4.6" rx="0.6" fill="#076678" transform="translate(.36 .53)" opacity=".9" />
+    <rect x="9.4" y="9.4" width="4.6" height="4.6" rx="0.6" fill="#458588" />
+    <rect x="9.4" y="9.4" width="4.6" height="4.6" rx="0.6" fill="none" stroke="#A4C2B0" opacity=".6" stroke-width=".27" stroke-linejoin="round" />
+  </g>
+</svg>

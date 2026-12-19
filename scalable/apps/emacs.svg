@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Emacs</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="m8 13 12-7h30l6 7v34L43 57H8Z"/>
+    <path fill="#E4ABC0" d="m8 13 12-7h30l-7 7Z"/>
+    <path fill="#B16286" d="M8 13h35v44H8Z"/>
+    <path fill="#FBF1C7" d="M13 18h25v32H13Z"/>
+    <path fill="none" stroke="#8F3F71" stroke-width="3.2" stroke-linecap="round" d="M32 24H20v17h12m-12-8h10"/>
+    <path fill="#458588" d="m46 26 7-5v22l-7 5Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" d="m48 29 3-2"/>
+  </g>
+</svg>

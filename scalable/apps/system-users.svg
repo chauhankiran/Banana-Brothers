@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Users and Groups</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="M28 42q0-13 15-15 13 0 13 10v9l-11 7H28Z"/>
+    <path fill="#458588" d="M28 42q0-13 15-15 8 0 8 10v9l-10 6H28Z"/>
+    <circle cx="43" cy="20" r="8" fill="#D5C4A1"/>
+    <path fill="#8F3F71" d="M8 43q0-13 15-15 16 0 16 13v10l-9 6H8Z"/>
+    <path fill="#B16286" d="M8 43q0-13 15-15 10 0 10 13v16H8Z"/>
+    <circle cx="22" cy="21" r="10" fill="#F2C560"/>
+    <path fill="none" stroke="#FBF1C7" stroke-linecap="round" d="M16 20q2-5 6-5"/>
+  </g>
+</svg>

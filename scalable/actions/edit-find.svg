@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Find</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m36 36 5-4 15 13q5 5 0 10-4 4-9 0L34 42Z"/>
+    <path fill="none" stroke="#A4C2B0" stroke-width="2" stroke-linecap="round" d="m42 41 11 10"/>
+    <path fill="#B57614" fill-rule="evenodd" d="M46 26a20 20 0 1 1-40 0 20 20 0 0 1 40 0Zm-7 0a13 13 0 1 0-26 0 13 13 0 0 0 26 0Z"/>
+    <path fill="#D79921" fill-rule="evenodd" d="M44 23a19 19 0 1 1-38 0 19 19 0 0 1 38 0Zm-6 0a13 13 0 1 0-26 0 13 13 0 0 0 26 0Z"/>
+    <path fill="none" stroke="#FBF1C7" stroke-width="2" stroke-linecap="round" d="M10 20q2-9 11-12"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Window Manager</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#076678" d="m16 15 10-8h29v33l-9 8H16Z"/>
+    <path fill="#A4C2B0" d="m16 15 10-8h29l-9 8Z"/>
+    <path fill="#458588" d="M16 15h30v33H16Z"/>
+    <path fill="#8F3F71" d="m7 27 9-8h31v27l-9 8H7Z"/>
+    <path fill="#E4ABC0" d="m7 27 9-8h31l-9 8Z"/>
+    <path fill="#B16286" d="M7 27h31v27H7Z"/>
+    <path fill="#FBF1C7" d="M11 33h23v16H11Z"/>
+    <path fill="none" stroke="#8F3F71" d="M22 34v14m-10-7h9"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Cut</title>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#928374" d="M25 35 47 8q4-3 6 0 0 11-18 30l-7 6Z"/>
+    <path fill="#EBDBB2" d="M39 36 19 7q-3-3-6-1 1 12 16 31l6 7Z"/>
+    <path fill="#8F3F71" d="M24 32q-5 1-5 8a9 9 0 1 0 12 10l5-13-5-3-5 10a5 5 0 1 1-6 0Z"/>
+    <path fill="#B16286" d="M39 32q5 1 5 8a9 9 0 1 1-12 10l-5-13 5-3 5 10a5 5 0 1 0 6 0Z"/>
+    <circle cx="32" cy="32" r="2.4" fill="#D79921"/>
+  </g>
+</svg>

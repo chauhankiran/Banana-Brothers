@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Print Settings</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#928374" d="M7 28 20 17h36v23L44 52H7Z"/>
+    <path fill="#EBDBB2" d="M7 28 20 17h36L44 28Z"/>
+    <path fill="#D5C4A1" d="M7 28h37v24H7Z"/>
+    <path fill="#3C3836" d="M14 35h23v9H14Z"/>
+    <path fill="#FBF1C7" d="m19 24 5-14h23l-5 14Zm-2 17h17l3 15H14Z"/>
+    <path d="M23 16h16m-21 31h12m-13 5h15" fill="none" stroke="#928374" stroke-linecap="round"/>
+    <circle cx="41" cy="33" r="1.6" fill="#689D6A" stroke="none"/>
+    <path fill="#458588" d="m47 39 10-8v5l-10 8Z"/>
+  </g>
+</svg>

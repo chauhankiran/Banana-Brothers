@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>LibreOffice Impress</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#AF3A03" d="m10 16 12-9h26l8 8v32l-12 10H10Z"/>
+    <path fill="#F2A16E" d="m10 16 12-9h26l-9 9Z"/>
+    <path fill="#D65D0E" d="M10 16h28l8 8v33H10Z"/>
+    <path fill="#D5C4A1" d="M38 16v8h8Z"/>
+    <path fill="#FBF1C7" d="M15 27h26v24H15Z"/>
+    <path fill="#D79921" d="M19 31h18v12H19Z"/>
+    <path fill="none" d="M28 43v5m-4 0h8"/>
+    <path fill="#FBF1C7" stroke="none" d="m26 33 7 4-7 4Z"/>
+  </g>
+</svg>

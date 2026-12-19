@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Games</title>
+  <ellipse cx="32" cy="55" rx="24" ry="3.5" fill="#504945" opacity=".19"/>
+  <g stroke="#504945" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#8F3F71" d="M25 25 46 15q9-3 12 6l2 14q1 7-5 9-3 1-8-4l-8-3-17 15q-8 7-12 1L5 47Z"/>
+    <path fill="#B16286" d="M12 24q5-6 13-3l13-3 8-5q9-3 12 6l2 12q1 7-5 9-3 1-8-4l-9-3-17 14q-8 7-12 1l-4-8Z"/>
+    <path fill="none" stroke="#E4ABC0" stroke-linecap="round" d="M8 37q6-15 14-13m19-5 6-3q5-2 8 2"/>
+    <path fill="#3C3836" d="M16 31h4v4h4v4h-4v4h-4v-4h-4v-4h4Z"/>
+    <circle cx="47" cy="22" r="3" fill="#D79921"/>
+    <circle cx="52" cy="28" r="3" fill="#689D6A"/>
+  </g>
+</svg>
